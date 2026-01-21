@@ -226,11 +226,12 @@ Speech analysis is a promising, non-invasive tool for brain health monitoring, y
 
 ## 👥 Contact
 
-**Principal Investigator:**  
-[Your Name]  
-[Your Institution]  
-Email: [your.email@institution.edu]  
-GitHub: [@dehghanr](https://github.com/dehghanr)
+**Developer:**  
+**Mohammad Dehghan Rouzi**  
+AI Scientist at UCLA Health  
+📧 Email: mrouzi@mednet.ucla.edu | mhm.rouzi@gmail.com  
+🔗 LinkedIn: [linkedin.com/in/mohammad-dehghan-rouzi](https://www.linkedin.com/in/mohammad-dehghan-rouzi/)  
+💻 GitHub: [@dehghanr](https://github.com/dehghanr)
 
 **Study Information:**  
 - Healthy Minds for Life (HML) Study
