@@ -1,0 +1,197 @@
+================================================================
+   GITHUB REPOSITORY READY FOR UPLOAD
+================================================================
+
+Location: Z:\UCLA projects\Speech for Frailty videos\Codes\github_upload
+
+All files have been prepared for your GitHub repository:
+https://github.com/dehghanr/speech
+
+================================================================
+   FILES CREATED
+================================================================
+
+1. ✓ README.md
+   - Comprehensive documentation with study background
+   - Installation instructions
+   - Usage examples
+   - Speech features descriptions
+   - Key findings from your study
+   - Citation template
+
+2. ✓ notebooks/1_speech_transcription.ipynb
+   - Clean, well-documented notebook for Whisper transcription
+   - Single file and batch processing examples
+   - Detailed comments and markdown cells
+
+3. ✓ notebooks/2_transcript_analysis.ipynb
+   - Feature extraction pipeline
+   - Statistical analysis (Pearson correlation, t-tests, Cohen's d)
+   - Visualization code
+   - Complete analysis workflow
+
+4. ✓ requirements.txt
+   - All Python dependencies with version constraints
+   - Organized by category
+
+5. ✓ LICENSE
+   - MIT License (standard for open-source research code)
+
+6. ✓ .gitignore
+   - Protects against accidentally uploading data files
+   - Excludes .xlsx, .mp3, and other sensitive file types
+
+7. ✓ UPLOAD_INSTRUCTIONS.md
+   - Step-by-step guide for uploading to GitHub
+   - Both web interface and command-line methods
+
+================================================================
+   BEFORE UPLOADING - ACTION REQUIRED
+================================================================
+
+Please update these placeholders in README.md:
+
+1. Citation section (around line 220):
+   - [ ] Add complete author list
+   - [ ] Add journal name
+   - [ ] Add DOI
+   - [ ] Add publication year
+
+2. Contact section (around line 242):
+   - [ ] Add your full name
+   - [ ] Add your institution
+   - [ ] Add your email address
+
+3. LICENSE file (line 3):
+   - [ ] Replace [Your Name/Institution] with actual info
+
+================================================================
+   HOW TO UPLOAD
+================================================================
+
+OPTION A: GitHub Web Interface (Recommended)
+---------------------------------------------
+1. Go to https://github.com/dehghanr/speech
+2. Click "Add file" → "Upload files"
+3. Drag and drop ALL files from this folder
+4. Commit with message: "Add speech analysis code and documentation"
+
+OPTION B: Git Command Line
+---------------------------
+1. Open PowerShell in this directory
+2. Run:
+   git init
+   git remote add origin https://github.com/dehghanr/speech.git
+   git add .
+   git commit -m "Add speech analysis code and documentation"
+   git push -u origin main
+
+See UPLOAD_INSTRUCTIONS.md for detailed steps.
+
+================================================================
+   WHAT THESE CODES DO
+================================================================
+
+Based on your manuscript, this code pipeline:
+
+1. TRANSCRIPTION (Notebook 1):
+   - Uses OpenAI's Whisper model (large) for speech-to-text
+   - Extracts word-level timestamps and confidence scores
+   - Processes audio from dual-task UEF test recordings
+   - Outputs: Excel files with transcriptions
+
+2. ANALYSIS (Notebook 2):
+   - Preprocesses transcripts (removes instructions, validates data)
+   - Applies confidence filtering (threshold = 0.75)
+   - Corrects AI transcription errors
+   - Extracts 11 speech biomarkers:
+     
+     Articulatory & Timing:
+     • Articulation duration
+     • Articulation variability (CV)
+     • Voice time
+     • Pause time
+     • Voice time ratio
+     
+     Pausing & Hesitation:
+     • Number of long pauses (>1.5s)
+     • Longest pause duration
+     • Duration standard deviation
+     
+     Counting Performance:
+     • Number of countings
+     • Number of errors
+     • Max pause duration
+   
+   - Performs statistical analysis:
+     • Pearson correlations with MoCA scores
+     • Independent t-tests (Normal vs. MCI)
+     • Cohen's d effect sizes
+   
+   - Creates visualizations (box plots)
+
+================================================================
+   KEY STUDY FINDINGS (from your abstract)
+================================================================
+
+Sample: 319 participants (209 healthy, 110 MCI)
+Task: 20-second backward counting during rapid arm movements
+
+Results:
+• MCI group: slower speech, more pauses, fewer words
+• Speech features alone: AUC = 0.72
+• Combined model (demographics + PROs + speech): AUC = 0.79
+• All speech features significantly correlated with MoCA scores
+
+Conclusion: Automated speech analysis using everyday devices 
+provides scalable, remote cognitive screening.
+
+================================================================
+   IMPORTANT NOTES
+================================================================
+
+✓ Your ORIGINAL files remain UNCHANGED in:
+  Z:\UCLA projects\Speech for Frailty videos\Codes\
+
+✓ Only the files in this github_upload folder should be uploaded
+
+✓ No participant data or identifiable information is included
+
+✓ .gitignore prevents accidental upload of .xlsx, .mp3 files
+
+✓ Code is generalized and well-documented for reuse
+
+================================================================
+   JOURNAL REQUIREMENTS MET
+================================================================
+
+✓ Code availability statement: ✓
+✓ Proper documentation: ✓
+✓ Installation instructions: ✓
+✓ Usage examples: ✓
+✓ Open-source license: ✓
+✓ Public repository: Ready to upload
+
+================================================================
+   QUESTIONS OR ISSUES?
+================================================================
+
+If you need any modifications to:
+- README formatting or content
+- Notebook structure or comments
+- Requirements or dependencies
+- License type
+
+Just let me know and I can update the files.
+
+================================================================
+   READY TO UPLOAD!
+================================================================
+
+Everything is prepared. Follow the instructions in
+UPLOAD_INSTRUCTIONS.md to publish your code to GitHub.
+
+Good luck with your manuscript submission!
+
+================================================================
+
